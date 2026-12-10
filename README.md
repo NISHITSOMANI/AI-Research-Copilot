@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# AI-Research-Copilot
-=======
 # AI Research Copilot
 
 A Retrieval-Augmented Generation (RAG) system for research papers. This application allows you to ingest, search, and ask questions about research papers using natural language.
@@ -114,4 +111,3 @@ ai-research-copilot/
 ## License
 
 MIT License - Feel free to use this project for any purpose.
->>>>>>> 94b73b4 (AI-Research-Copilot Initialized)
